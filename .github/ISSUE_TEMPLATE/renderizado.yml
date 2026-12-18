@@ -1,0 +1,29 @@
+name: Error de renderizado
+description: Un documento se ve distinto que en GitHub
+labels: [renderizado]
+body:
+  - type: textarea
+    id: markdown
+    attributes:
+      label: Markdown mínimo que lo reproduce
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Cómo se ve en GitHub
+      description: Captura o descripción.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Cómo se ve en MD Viewer
+    validations:
+      required: true
+  - type: input
+    id: entorno
+    attributes:
+      label: Versión de MD Viewer y sistema operativo
+      placeholder: 0.2.1 · macOS 27.2 (Apple Silicon) o Windows 11
