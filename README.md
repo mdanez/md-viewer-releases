@@ -76,9 +76,12 @@ Para abrir siempre los `.md` con MD Viewer: clic derecho sobre un archivo → **
 
 ## Actualizar y desinstalar
 
-- **Actualizar:** descarga el instalador de la nueva versión e instálalo encima. En macOS, arrastra
-  la app nueva a Aplicaciones y elige **Reemplazar**; es posible que tengas que autorizarla de
-  nuevo.
+- **Actualizar:** MD Viewer busca versiones nuevas al abrirse y te avisa con un recuadro abajo a
+  la derecha. Pulsa **Actualizar y reiniciar** y listo; si tienes cambios sin guardar, te pregunta
+  antes. También puedes buscar a mano pulsando el número de versión en la barra inferior. La app
+  solo consulta esta página de releases, sin enviar datos.
+  Si tienes la versión 0.2.1 o una anterior, descarga e instala la nueva una última vez a mano: en
+  macOS, arrastra la app a Aplicaciones y elige **Reemplazar**.
 - **Desinstalar en macOS:** arrastra MD Viewer de Aplicaciones a la Papelera.
 - **Desinstalar en Windows:** Configuración → Aplicaciones → MD Viewer → Desinstalar.
 

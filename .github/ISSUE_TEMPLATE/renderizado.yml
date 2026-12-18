@@ -26,4 +26,4 @@ body:
     id: entorno
     attributes:
       label: Versión de MD Viewer y sistema operativo
-      placeholder: 0.2.1 · macOS 27.2 (Apple Silicon) o Windows 11
+      placeholder: 0.3.0 · macOS 27.2 (Apple Silicon) o Windows 11
